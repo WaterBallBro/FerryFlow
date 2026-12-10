@@ -1,0 +1,1 @@
+{"name": "FerryFlow", "short_name": "FerryFlow", "start_url": "./index.html", "display": "standalone", "background_color": "#102c3e", "theme_color": "#102c3e", "icons": [{"src": "icon-amoled.png", "sizes": "512x512", "type": "image/png"}], "id": "./index.html", "scope": "./"}
